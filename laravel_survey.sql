@@ -1,4 +1,20 @@
 /*!999999\- enable the sandbox mode */ 
+-- MariaDB dump 10.19  Distrib 10.5.25-MariaDB, for Linux (x86_64)
+--
+-- Host: localhost    Database: laravel_survey
+-- ------------------------------------------------------
+-- Server version	10.5.25-MariaDB
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 --
 -- Table structure for table `answers`
@@ -55,3 +71,45 @@ LOCK TABLES `questions` WRITE;
 INSERT INTO `questions` VALUES (1,1,1,'You’,ve just arrived in a new town. You immediately:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(2,1,2,'Wizards are:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(3,1,3,'What’s the best way to test for trapdoors?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(4,1,4,'It’s late at night, the moon is full, and you notice that your partner is turning hairy. What do you do?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(5,1,5,'A portable hole:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(6,1,6,'Given the choice, you’d rather have:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(7,1,7,'Describe a hill giant.','2024-08-18 15:31:15','2024-08-18 15:31:15'),(8,1,8,'You are in a cave when your torch goes out. You:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(9,1,9,'Your deity tells you to walk on hot coals. You promptly:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(10,1,10,'You find out that the ship you are on is manned by vicious, savage buccaneers. You:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(11,1,11,'What makes your mouth water?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(12,1,12,'What is a bard?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(13,1,13,'What scares you the most?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(14,1,14,'Which would you take as your share of the loot?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(15,1,15,'Someone in your party is a thief. It’s probably:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(16,1,16,'You are trapped by a cave-in. You immediately:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(17,1,17,'Your favorite choice for a pet would be:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(18,1,18,'How can you detect for evil alignment among your henchmen?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(19,1,19,'What is the first thing you should say when you spot a bugbear?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(20,1,20,'If there’s anything you hate, it’s:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(21,1,21,'Witches:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(22,1,22,'There’s nothing more exciting than:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(23,1,23,'What heals all wounds?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(24,1,24,'Select a title for yourself.','2024-08-18 15:31:15','2024-08-18 15:31:15'),(25,1,25,'Keep an eye on your fellow traveler. He might be:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(26,1,26,'A princess is trapped in a dragon’s cave. You should:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(27,1,27,'What.s the most important thing about making camp?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(28,1,28,'The best kind of partner is one with:','2024-08-18 15:31:15','2024-08-18 15:31:15'),(29,1,29,'If you had to choose one of four doors before you, which would it be?','2024-08-18 15:31:15','2024-08-18 15:31:15'),(30,1,30,'In matters of life and death, you should:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(31,1,31,'You find the thief who stole your horse, money bag, and provisions. You then:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(32,1,32,'Before you.d ever abandon your friends, you’d rather:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(33,1,33,'.Halt!. means:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(34,1,34,'If asked what your price is for a dirty adventuring job, what do you say?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(35,1,35,'You find yourself alone and unarmed in a cave with 100 hungry carnivorous apes. What is your next move?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(36,1,36,'You must never forget:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(37,1,37,'The best way to handle a poisonous spider is:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(38,1,38,'An ogre invites you to dinner. You should:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(39,1,39,'You find a dwarf chained in a cell. He says that he’ll lead you to lots of treasure if you release him. You should:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(40,1,40,'There is a disguised dragon in the room. It must be:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(41,1,41,'Your castle has been overrun by hobgoblins. You.ve been fighting and running from them all day, and have finally managed to hide from them. Then, your henchman knocks over a vase. You then:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(42,1,42,'You are trapped in a 10. × 10. room, and the walls are closing in. What do you do?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(43,1,43,'What.s the best way to catch a golem?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(44,1,44,'What.s a good sign that you.ve had too much to drink?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(45,1,45,'What\'s a druid good for?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(46,1,46,'If you were told that a treasure lay in a hole in the wall, would you stick your hand inside?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(47,1,47,'How strong are you?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(48,1,48,'Do you think there should be rights for orcs?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(49,1,49,'Describe a daring deed.','2024-08-18 15:31:16','2024-08-18 15:31:16'),(50,1,50,'What is the best thing you can say about skeletons?','2024-08-18 15:31:16','2024-08-18 15:31:16'),(51,2,1,'You’,ve just arrived in a new town. You immediately:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(52,3,1,'You’,ve just arrived in a new town. You immediately:','2024-08-18 15:31:16','2024-08-18 15:31:16'),(53,4,1,'You’,ve just arrived in a new town. You immediately:','2024-08-18 15:31:16','2024-08-18 15:31:16');
 /*!40000 ALTER TABLE `questions` ENABLE KEYS */;
 UNLOCK TABLES;
+
+--
+-- Table structure for table `users`
+--
+
+DROP TABLE IF EXISTS `users`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8 */;
+CREATE TABLE `users` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `name` varchar(255) NOT NULL,
+  `email` varchar(255) NOT NULL,
+  `email_verified_at` timestamp NULL DEFAULT NULL,
+  `password` varchar(255) NOT NULL,
+  `remember_token` varchar(100) DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `users_email_unique` (`email`)
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `users`
+--
+
+LOCK TABLES `users` WRITE;
+/*!40000 ALTER TABLE `users` DISABLE KEYS */;
+INSERT INTO `users` VALUES (1,'Michael Browne','phelandhu@gmail.com',NULL,'$2y$12$twFmxhm0/4Ptjy0NmXgoKe1ucg5BXG3fAdBHUS.kCzBthLfnG5PmS',NULL,'2025-01-13 02:22:20','2025-01-13 02:22:20');
+/*!40000 ALTER TABLE `users` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2025-01-18  6:36:12
