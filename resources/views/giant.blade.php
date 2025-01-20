@@ -20,7 +20,7 @@
                 @endforeach
             
                 @csrf
-                <x-input-error :messages="$errors->get('message')" class="mt-2" />
+                <x-input-error :messages="$errors->get('message')" class="mt-2" id="errorShow"/>
                 <x-primary-button class="mt-4">{{ __('Judge me') }}</x-primary-button>
             </form>
         @else
@@ -28,3 +28,23 @@
         @endif
     </div>
 </x-app-layout>
+
+<script>
+    window.onload = function() {
+        $("form").submit(function(e){
+            if(validateform() === false) {
+                e.preventDefault();
+                alert('You missed (at least) one of the questions. Go back and check.')
+            }
+        });
+    }
+    function validateform()
+    {
+        if ($('input:radio:checked[name^="answer"]').length === ($('input:radio[name^="answer"]').length/4))
+        {
+            return true;
+        } else {
+            return false;
+        }
+    }
+</script>

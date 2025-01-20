@@ -1000,6 +1000,7 @@ class SurveySeeder extends Seeder
             'question_number' => 33,
             'question' => "`Halt!` means:"
             ]);
+        $question_id = $question->id;
         Answer::create ([
             'question_id' => $question_id,
             'placement' => 'A',

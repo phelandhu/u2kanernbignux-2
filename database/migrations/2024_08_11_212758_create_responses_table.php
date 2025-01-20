@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->integer('user_id');
             $table->integer('survey_id');
-            $table->string('response');
+            $table->string('response', 1024);
             $table->timestamps();
         });
     }
