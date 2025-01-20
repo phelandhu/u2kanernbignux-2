@@ -8,6 +8,9 @@
                     <a href="{{ route('dashboard') }}">
                         <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
                     </a>
+                    <a href="{{ route('giant') }}">
+                        <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
+                    </a>
                 </div>
 
                 <!-- Navigation Links -->
@@ -17,6 +20,9 @@
                     </x-nav-link>
                     <x-nav-link :href="route('giant')" :active="request()->routeIs('giant')">
                         {{ __('G.I.A.N.T.') }}
+                    </x-nav-link>
+                    <x-nav-link :href="route('steal')" :active="request()->routeIs('steal')">
+                        {{ __('S.T.E.A.L.') }}
                     </x-nav-link>
                 </div>
             </div>
@@ -72,6 +78,12 @@
         <div class="pt-2 pb-3 space-y-1">
             <x-responsive-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                 {{ __('Dashboard') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('giant')" :active="request()->routeIs('giant')">
+                {{ __('G.I.A.N.T.') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('giant')" :active="request()->routeIs('giant')">
+                {{ __('S.T.E.A.L.') }}
             </x-responsive-nav-link>
         </div>
 

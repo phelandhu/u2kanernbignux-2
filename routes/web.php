@@ -4,6 +4,7 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\GiantController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\ResponseController;
+use App\Http\Controllers\StealController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -26,6 +27,8 @@ Route::get('/giant', function () {
 */
 Route::get('/giant', [GiantController::class, 'show'])->middleware(['auth', 'verified'])->name('giant');
 Route::post('/giant', [GiantController::class, 'create'])->middleware(['auth', 'verified'])->name('giant');
+Route::get('/steal', [StealController::class, 'show'])->middleware(['auth', 'verified'])->name('steal');
+Route::post('/steal', [StealController::class, 'create'])->middleware(['auth', 'verified'])->name('steal');
 
 Route::get('/showResult/{surveyResponse_id}', [ResponseController::class, 'showResult'])->middleware(['auth', 'verified'])->name('result');
 
