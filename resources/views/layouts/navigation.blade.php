@@ -4,7 +4,7 @@
         <div class="flex justify-between h-16">
             <div class="flex">
                 <!-- Logo -->
-                <div class="shrink-0 flex items-center">
+                <div class="shrink-1 flex items-center">
                     <a href="{{ route('dashboard') }}">
                         <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
                     </a>
@@ -15,8 +15,8 @@
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
                     </x-nav-link>
-                    <x-nav-link :href="route('giant')" :active="request()->routeIs('giant')">
-                        {{ __('G.I.A.N.T.') }}
+                    <x-nav-link :href="route('spud')" :active="request()->routeIs('spud')">
+                        {{ __('S.P.U.D.') }}
                     </x-nav-link>
                     <x-nav-link :href="route('steal')" :active="request()->routeIs('steal')">
                         {{ __('S.T.E.A.L.') }}
@@ -76,8 +76,8 @@
             <x-responsive-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                 {{ __('Dashboard') }}
             </x-responsive-nav-link>
-            <x-responsive-nav-link :href="route('giant')" :active="request()->routeIs('giant')">
-                {{ __('G.I.A.N.T.') }}
+            <x-responsive-nav-link :href="route('spud')" :active="request()->routeIs('spud')">
+                {{ __('S.P.U.D.') }}
             </x-responsive-nav-link>
             <x-responsive-nav-link :href="route('steal')" :active="request()->routeIs('steal')">
                 {{ __('S.T.E.A.L.') }}

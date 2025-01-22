@@ -1,9 +1,9 @@
 <?php
 
 use App\Http\Controllers\DashboardController;
-use App\Http\Controllers\GiantController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\ResponseController;
+use App\Http\Controllers\SpudController;
 use App\Http\Controllers\StealController;
 use Illuminate\Support\Facades\Route;
 
@@ -25,8 +25,8 @@ Route::get('/giant', function () {
     return view('giant');
 })->middleware(['auth', 'verified'])->name('giant');
 */
-Route::get('/giant', [GiantController::class, 'show'])->middleware(['auth', 'verified'])->name('giant');
-Route::post('/giant', [GiantController::class, 'create'])->middleware(['auth', 'verified'])->name('giant');
+Route::get('/spud', [SpudController::class, 'show'])->middleware(['auth', 'verified'])->name('spud');
+Route::post('/spud', [SpudController::class, 'create'])->middleware(['auth', 'verified'])->name('spud');
 Route::get('/steal', [StealController::class, 'show'])->middleware(['auth', 'verified'])->name('steal');
 Route::post('/steal', [StealController::class, 'create'])->middleware(['auth', 'verified'])->name('steal');
 

@@ -72,10 +72,19 @@
                     </header>
 
                     <main class="mt-6">
-                        <div class="grid gap-6 text-center lg:grid-cols-2 lg:gap-8" id="parchment">
-                           <p>    Times are hard, and adventures promising wealth and fame are few and far between. How can you make sure that you are right for the adventurer's life?  How? It's easy! Here at the Greyhawk Institute for Adventurous Neophyte Training, we have come up with the sure-fire solution: the Superior Personality Under Development course. That's right! Personality is the key to conquest! It's the real reason one fighter is chosen over the other when adventuring groups are formed. Are you too sophisticated for hack-n-slash? Do friends call you "stupid" as a compliment? Do rabid orcish marauders think of you as being too aggressive?  No problem!
-                            At the Greyhawk Institute for Adventurous Neophyte Training, we'll put you through an intense program of classroom instruction and on-the-job training. Also, at no extra cost, you will receive our Superior Personality Under Development study guide. Just take a few minutes and fill out the following application. You can't afford to pass this opportunity by!
-                       We here at <span class="">U 2 Kan Ern Big Bux</span>&trade; can help you with that decision.</p>
+                        <div class="mx-auto w-full max-w-6xl pb-10 lg:py-12 lg:px-8">
+                            <div class="space-y-6 sm:px-6 lg:col-span-12 lg:px-0">
+                                <div class="min-w-0 flex-1">
+                                    <div class="shadow sm:overflow-hidden sm:rounded-md">
+                                        <div class="bg-white px-4 py-6 sm:p-6">
+                                            <p>Times are hard, and adventures promising wealth and fame are few and far between. How can you make sure that you are right for the adventurer's life?  How? It's easy! Here at the Golarion Institute for Adventurous Neophyte Training, we have come up with the sure-fire solution: the Superior Personality Under Development course. That's right! Personality is the key to conquest! It's the real reason one fighter is chosen over the other when adventuring groups are formed. Are you too sophisticated for hack-n-slash? Do friends call you "stupid" as a compliment? Do rabid orcish marauders think of you as being too aggressive?  No problem!
+                                            At the Golarion Institute for Adventurous Neophyte Training, we'll put you through an intense program of classroom instruction and on-the-job training. Also, at no extra cost, you will receive our Superior Personality Under Development study guide. Just take a few minutes and fill out the following application. You can't afford to pass this opportunity by!
+                                            We here at <span class="">G.I.A.N.T.</span>&trade; can help you with that decision.</p>
+                                            <span class="text-center"><P>Remember our motto: U 2 Kan Ern Big Bux</P></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </main>
 

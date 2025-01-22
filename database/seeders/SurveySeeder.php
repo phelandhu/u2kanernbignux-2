@@ -16,7 +16,7 @@ class SurveySeeder extends Seeder
     public function run(): void
     {
         $survey = Survey::create([
-            'name' => 'G.I.A.N.T.'
+            'name' => 'S.P.U.D.'
         ]);
 
         $this->CreateQuestion($survey->id);

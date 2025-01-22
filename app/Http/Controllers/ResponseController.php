@@ -93,17 +93,17 @@ class ResponseController extends Controller
 
             for ($i = 0; $i < 3; $i++) {
                 $temp = prev($surveyResponseArray);
-                $answerArray[key($surveyResponseArray)] = $temp;  
-
+                $answerArray[key($surveyResponseArray)] = $temp;
             }
 
             $testResult = '';
-            
             $evaluation = array_keys($answerArray, max($answerArray));
+
             if(count($evaluation) > 1) {
                 $temp = $evaluation[rand(0, 1)];
                 $evaluation[0] = $temp;
             }
+            
             switch($evaluation[0]) {
                 case 'D':
                     $testResult = "Well, it appears that you have probably done more than your share of adventuring, and there's not much more we can add to your training. In fact, if you have some free time, we'd like you to join our teaching staff. Sure, others may call you a bloodthirsty maniac, but hey, who cares? We'll give you a portable hole full of beer and a major land war. Where can you beat that? You're darn right.";
@@ -121,7 +121,7 @@ class ResponseController extends Controller
 
             // This will be for when I add the second test in, S.T.E.A.L.
             if($survey_id==1) {
-                $view = 'giant_result';
+                $view = 'spud_result';
             } else {
 
             }

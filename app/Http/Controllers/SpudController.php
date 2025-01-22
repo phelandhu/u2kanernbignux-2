@@ -7,7 +7,7 @@ use App\Services\SurveyService;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
-class GiantController extends Controller
+class SpudController extends Controller
 {
     public function __construct(SurveyService $surveyService)
     {
@@ -18,7 +18,7 @@ class GiantController extends Controller
     {
         $id = 1;
         $survey = $this->surveyService->getQuestions($id);
-        return view('giant', [
+        return view('spud', [
             'survey' => $survey
         ]);
     }
@@ -67,7 +67,7 @@ class GiantController extends Controller
 
         $id = 1;
         $survey = $this->surveyService->getQuestions($id);
-        return view('giant_result', [
+        return view('spud_result', [
             'survey' => $survey,
             'results' => $responseJSON,
             'surveyResponse' => $surveyResponseArray,
