@@ -24,9 +24,7 @@ class SurveyResponseService
 
     public function getByUserId(int $id)
     {
-        return Response::with('survey')->get();
-
-        //return Response::where('user_id', $id)->with('survey')->get();
+        return Response::where('user_id', $id)->with('survey')->get();
     }
 
     public function getQuestions(int $id)

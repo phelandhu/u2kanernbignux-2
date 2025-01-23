@@ -1,0 +1,14 @@
+{
+	"questions": [
+		{
+			"id": "0001",
+			"question":"You’ve just arrived in a new town. You immediately:",
+				"answers": {
+					"A":"sigh in relief.",
+					"B":"find the nearest tavern.",
+					"C":"strip down to your underwear.",
+					"D":"do all of the above, to start with."
+			}
+		}
+	]
+}

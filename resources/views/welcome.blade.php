@@ -77,9 +77,15 @@
                                 <div class="min-w-0 flex-1">
                                     <div class="shadow sm:overflow-hidden sm:rounded-md">
                                         <div class="bg-white px-4 py-6 sm:p-6">
-                                            <p>Times are hard, and adventures promising wealth and fame are few and far between. How can you make sure that you are right for the adventurer's life?  How? It's easy! Here at the Golarion Institute for Adventurous Neophyte Training, we have come up with the sure-fire solution: the Superior Personality Under Development course. That's right! Personality is the key to conquest! It's the real reason one fighter is chosen over the other when adventuring groups are formed. Are you too sophisticated for hack-n-slash? Do friends call you "stupid" as a compliment? Do rabid orcish marauders think of you as being too aggressive?  No problem!
-                                            At the Golarion Institute for Adventurous Neophyte Training, we'll put you through an intense program of classroom instruction and on-the-job training. Also, at no extra cost, you will receive our Superior Personality Under Development study guide. Just take a few minutes and fill out the following application. You can't afford to pass this opportunity by!
-                                            We here at <span class="">G.I.A.N.T.</span>&trade; can help you with that decision.</p>
+                                            <p>Times are hard, and adventures promising wealth and fame are few and far between. How can you make sure that you are right for the adventurer's life?  How? It's easy! Here at the Golarion Institute for Adventurous Neophyte Training, we have come up with the sure-fire solution: the Superior Personality Under Development course.</p>
+                                            <p>That's right! Personality is the key to conquest! It's the real reason one fighter is chosen over the other when adventuring groups are being formed.</p>
+                                            <p>Are you too sophisticated for hack-n-slash?</p>
+                                            <p>Do friends call you "stupid" as a compliment?</p>
+                                            <p>Do rabid orcish marauders think of you as being too aggressive?</p>
+                                            <p>No problem!</p>
+                                            <p>At the Golarion Institute for Adventurous Neophyte Training, we'll put you through an intense program of classroom instruction and on-the-job training. Also, at no extra cost, you will receive our Superior Personality Under Development study guide. Just take a few minutes and fill out the following application. You can't afford to pass this opportunity by!</p>
+                                            <p>In the future you may want to consider our other courses. Right now we are setting up schedules for our class on Strategic Transfer of Equipment to Alternate Locations</p>
+                                            Can you be an adventurer? We here at <span class="">G.I.A.N.T.</span>&trade; can help you with that decision.</p>
                                             <span class="text-center"><P>Remember our motto: U 2 Kan Ern Big Bux</P></span>
                                         </div>
                                     </div>

@@ -1,0 +1,504 @@
+{
+	"questions": [
+		{
+			"id": "0001",
+			"question":"You’ve just arrived in a new town. You immediately:",
+				"answers": {
+					"A":"sigh in relief.",
+					"B":"find the nearest tavern.",
+					"C":"strip down to your underwear.",
+					"D":"do all of the above, to start with."
+			}
+		},
+		{
+			"id": "0002",
+			"question":"Wizards are:",
+			"answers": {
+				"A":"snappy dressers.",
+				"B":"valuable allies.",
+				"C":"awful darn smart.",
+				"D":"cute on the end of a spear."
+			}
+		},
+		{
+			"id": "0003",
+			"question":"What’s the best way to test for trapdoors?",
+			"answers": {
+				"A":"With eyes shut.",
+				"B":"Make the half-ogre go first.",
+				"C":"Jump up and down a lot.",
+				"D":"Burn the place to the ground."
+			}
+		},
+		{
+			"id": "0004",
+			"question":"It’s late at night, the moon is full, and you notice that your partner is turning hairy. What do you do?",
+			"answers": {
+				"A":"Compliment him on his coiffure.",
+				"B":"Whip out the scissors and wolvesbane.",
+				"C":"Check your pack for doggie chow.",
+				"D":"Join him."
+			}
+		},
+		{
+			"id": "0005",
+			"question":"A portable hole:",
+			"answers": {
+				"A":"a day keeps the ogre away.",
+				"B":"comes in handy in the king’s treasury.",
+				"C":"What?",
+				"D":"holds a lot of beer."
+			}
+		},
+		{
+			"id": "0006",
+			"question":"Given the choice, you’d rather have:",
+			"answers": {
+				"A":"lint-free chain mail.",
+				"B":"l,000,000 gold pieces.",
+				"C":"a chocolate-chip cookie.",
+				"D":"a sword and a major land war."
+			}
+		},		
+		{
+			"id": "0007",
+			"question":"Describe a hill giant.",
+			"answers": {
+				"A":"A large, smelly Muppet.",
+				"B":"Big, hairy, ugly, and strong.",
+				"C":"Your last blind date.",
+				"D":"All of the above."
+			}
+		},	
+		{
+			"id": "0008",
+			"question":"You are in a cave when your torch goes out. You:",
+			"answers": {
+				"A":"scream.",
+				"B":"cannot see.",
+				"C":"hit your head.",
+				"D":"throw the torch away and continue on ahead."
+			}
+		},	
+		{
+			"id": "0009",
+			"question":"Your deity tells you to walk on hot coals. You promptly:",
+			"answers": {
+				"A":"practice shouting Ouch! Ouch! Ouch!",
+				"B":"get a new deity.",
+				"C":"invite your friends to a cook-out.",
+				"D":"attack him."
+			}
+		},	
+		{
+			"id": "0010",
+			"question":"You find out that the ship you are on is manned by vicious, savage buccaneers. You:",
+			"answers": {
+				"A":"double-check the travel brochure.",
+				"B":"swim for shore.",
+				"C":"taunt them.",
+				"D":"join them."
+			}
+		},
+		{
+			"id": "0011",
+			"question":"What makes your mouth water?",
+			"answers": {
+				"A":"Vichyssoise.",
+				"B":"A leg of mutton and a jug of mead.",
+				"C":"A burger and fries. ",
+				"D":"A dead brontosaurus."
+			}
+		},
+		{
+			"id": "0012",
+			"question":"What is a bard?",
+			"answers": {
+				"A":"A sophisticated, wandering musician.",
+				"B":"My DM doesn’t allow them.",
+				"C":"A piece of lumber.",
+				"D":"The hair on your face"
+			}
+		},
+		{
+			"id": "0013",
+			"question":"What scares you the most?",
+			"answers": {
+				"A":"Gross, icky, crawly things.",
+				"B":"A tribe of bloodthirsty primitives on your doorstep.",
+				"C":"An umber hulk in leotards.",
+				"D":"Mom."
+			}
+		},
+		{
+			"id": "0014",
+			"question":"Which would you take as your share of the loot?",
+			"answers": {
+				"A":"Gems and jewelry.",
+				"B":"A treasure map.",
+				"C":"A wooden nickel.",
+				"D":"The loot."
+			}
+		},
+		{
+			"id": "0015",
+			"question":"Someone in your party is a thief. It’s probably:",
+			"answers": {
+				"A":"that mysterious, cloaked stranger.",
+				"B":"the dwarf with his hand in your pocket.",
+				"C":"your horse.",
+				"D":"all of the above. "
+			}
+		},
+		{
+			"id": "0016",
+			"question":"You are trapped by a cave-in. You immediately:",
+			"answers": {
+				"A":"scream again.",
+				"B":"try to dig your way out.",
+				"C":"choose the best position to be found in.",
+				"D":"kill the fool who knocked over the support beam."
+			}
+		},
+		{
+			"id": "0017",
+			"question":"Your favorite choice for a pet would be:",
+			"answers": {
+				"A":"a gerbil.",
+				"B":"a war dog.",
+				"C":"a dung beetle.",
+				"D":"a mammoth."
+			}
+		},
+		{
+			"id": "0018",
+			"question":"How can you detect for evil alignment among your henchmen?",
+			"answers": {
+				"A":"Look for bad penmanship.",
+				"B":"Cast a spell.",
+				"C":"Flip a coin.",
+				"D":"Use torture"
+			}
+		},
+		{
+			"id": "0019",
+			"question":"What is the first thing you should say when you spot a bugbear?",
+			"answers": {
+				"A":"So, how does my leg taste?",
+				"B":"Don’t come any closer! I’ve got a sword!",
+				"C":"Nice ears.",
+				"D":"Yo! Ugly! Let’s party!"
+			}
+		},
+		{
+			"id":"0020",
+			"question":"If there’s anything you hate, it’s:",
+			"answers": {
+				"A": "mismatched armor.",
+				"B": "being drawn and quartered.",
+				"C": "the letter c",
+				"D": "not got long to live."
+			}
+		},
+		{
+			"id":"0021",
+			"question":"Witches:",
+			"answers": {
+				"A": "make great gingerbread.",
+				"B": "aren’t allowed in my DM’s campaign, either.",
+				"C": "Where?",
+				"D": "don’t wear underwear."
+			}
+		},
+		{
+			"id":"0022",
+			"question":"There’s nothing more exciting than:",
+			"answers": {
+				"A": "the full moon at midnight.",
+				"B": "the thrill of victory.",
+				"C": "answering this question.",
+				"D": "hand-to-hand combat with a thousand cannibals."
+			}
+		},
+		{
+			"id":"0023",
+			"question":"What heals all wounds?",
+			"answers": {
+				"A": "Thyme.",
+				"B": "Time.",
+				"C": "Tyme.",
+				"D": "A week in a harem."
+			}
+		},
+		{
+			"id":"0024",
+			"question":"Select a title for yourself.",
+			"answers": {
+				"A": "Gerard the Thoughtful.",
+				"B": "Lars the Mighty.",
+				"C": "Fred.",
+				"D": "The Terror of Morovia."
+			}
+		},
+		{
+			"id":"0025",
+			"question":"Keep an eye on your fellow traveler. He might be:",
+			"answers": {
+				"A": "a barbarian.",
+				"B": "a thief.",
+				"C": "a Democrat.",
+				"D": "Demogorgon."
+			}
+		},
+		{
+			"id":"0026",
+			"question":"A princess is trapped in a dragon’s cave. You should:",
+			"answers": {
+				"A": "ask someone to help her out.",
+				"B": "rescue the princess.",
+				"C": "rescue the dragon.",
+				"D": "rob them both."
+			}
+		},
+		{
+			"id":"0027",
+			"question":"What’s the most important thing about making camp?",
+			"answers": {
+				"A": "Keep the marshmallows in a clean, dry place.",
+				"B": "Keep the fire low and post guards.",
+				"C": "Have appropriate party games.",
+				"D": "Have the others do all the work."
+			}
+		},
+		{
+			"id":"0028",
+			"question":"The best kind of partner is one with:",
+			"answers": {
+				"A": "a warm personality.",
+				"B": "a good sword-arm.",
+				"C": "a game of checkers.",
+				"D": "a keg of ale."
+			}
+		},
+		{
+			"id":"0029",
+			"question":"If you had to choose one of four doors before you, which would it be?",
+			"answers": {
+				"A": "The door out.",
+				"B": "The treasure-room door.",
+				"C": "That one.",
+				"D": "The booby-trapped door."
+			}
+		},
+		{
+			"id":"0030",
+			"question":"In matters of life and death, you should:",
+			"answers": {
+				"A": "choose life.",
+				"B": "avoid death.",
+				"C": "dress warmly.",
+				"D": "loot and kill and pillage and burn."
+			}
+		},
+		{
+			"id":"0031",
+			"question":"You find the thief who stole your horse, money bag, and provisions. You then:",
+			"answers": {
+				"A": "count from 1 to 10 before speaking.",
+				"B": "demand your belongings back, or else.",
+				"C": "give him the rest of your things.",
+				"D": "turn him into lasagne."
+			}
+		},
+		{
+			"id":"0032",
+			"question":"Before you.d ever abandon your friends, you’d rather:",
+			"answers": {
+				"A": "kiss a goat.",
+				"B": "slap a sunburned frost giant on the back.",
+				"C": "get permission first.",
+				"D": "get all of their money first."
+			}
+		},
+		{
+			"id":"0033",
+			"question":".Halt!. means:",
+			"answers": {
+				"A": "Surrender!.",
+				"B": "Stop!.",
+				"C": "Hello!.",
+				"D": "Attack!."
+			}
+		},
+		{
+			"id":"0034",
+			"question":"If asked what your price is for a dirty adventuring job, what do you say?",
+			"answers": {
+				"A": "Lunch at the Bulette Cafe.",
+				"B": "The going rate.",
+				"C": "I.ll pay anything!",
+				"D": "How much have you got? Your family, then. How much have they got? Mmm. Got any sisters?"
+			}
+		},
+		{
+			"id":"0035",
+			"question":"You find yourself alone and unarmed in a cave with 100 hungry carnivorous apes. What is your next move?",
+			"answers": {
+				"A": "Hide.",
+				"B": "Hide.",
+				"C": "Hide.",
+				"D": "Fight."
+			}
+		},
+		{
+			"id":"0036",
+			"question":"You must never forget:",
+			"answers": {
+				"A": "to clean up afterward.",
+				"B": "your spells.",
+				"C": "the. . . the, uh . . . uh . . .",
+				"D": "to check for treasure."
+			}
+		},
+		{
+			"id":"0037",
+			"question":"The best way to handle a poisonous spider is:",
+			"answers": {
+				"A": "from afar.",
+				"B": "with a glove.",
+				"C": "by blackmail.",
+				"D": "with a hammer of thunderbolts."
+			}
+		},
+		{
+			"id":"0038",
+			"question":"An ogre invites you to dinner. You should:",
+			"answers": {
+				"A": "check his references.",
+				"B": "decline.",
+				"C": "accept.",
+				"D": "show up wearing your best ogre-slayer."
+			}
+		},
+		{
+			"id":"0039",
+			"question":"You find a dwarf chained in a cell. He says that he’ll lead you to lots of treasure if you release him. You should:",
+			"answers": {
+				"A": "think about it.",
+				"B": "insist that he reveal the whereabouts of the treasure first.",
+				"C": "attack.",
+				"D": "release him."
+			}
+		},
+		{
+			"id":"0040",
+			"question":"There is a disguised dragon in the room. It must be:",
+			"answers": {
+				"A": "the terrier in love with your leg.",
+				"B": "the cow breathing fire.",
+				"C": "disguised.",
+				"D": "ready to die."
+			}
+		},
+		{
+			"id":"0041",
+			"question":"Your castle has been overrun by hobgoblins. You.ve been fighting and running from them all day, and have finally managed to hide from them. Then, your henchman knocks over a vase. You then:",
+			"answers": {
+				"A": "soil your pants.",
+				"B": "grit your teeth and ready your weapon.",
+				"C": "fix the vase.",
+				"D": "throw the henchman out into the hall."
+			}
+		},
+		{
+			"id":"0042",
+			"question":"You are trapped in a 10. × 10. room, and the walls are closing in. What do you do?",
+			"answers": {
+				"B": "Use a dagger to jam a wall.",
+				"C": "Leave.",
+				"A": "Yell for help.",
+				"D": "Wait for the hangover to pass."
+			}
+		},
+		{
+			"id":"0043",
+			"question":"What.s the best way to catch a golem?",
+			"answers": {
+				"A": "Set out a saucer of milk.",
+				"B": "Dig a humongously deep pit.",
+				"C": "Is that a disease?",
+				"D": "Wrestle him down and hog-tie him."
+			}
+		},
+		{
+			"id":"0044",
+			"question":"What.s a good sign that you.ve had too much to drink?",
+			"answers": {
+				"A": "The room is spinning.",
+				"B": "A wench is leaving the room with your money and your clothes, and you are smiling.",
+				"C": "You.re out of milk.",
+				"D": "Your boots are covered with your dinner."
+			}
+		},
+		{
+			"id":"0045",
+			"question":"What`s a druid good for?",
+			"answers": {
+				"A": "Flower arrangments.",
+				"B": "Nature spells.",
+				"C": "Beats me.",
+				"D": "Calling forest creatures for target practice."
+			}
+		},
+		{
+			"id":"0046",
+			"question":"If you were told that a treasure lay in a hole in the wall, would you stick your hand inside?",
+			"answers": {
+				"A": "No.",
+				"B": "Maybe.",
+				"C": "Inside what?",
+				"D": "Yes."
+			}
+		},
+		{
+			"id":"0047",
+			"question":"How strong are you?",
+			"answers": {
+				"A": "Not very.",
+				"B": "Above average.",
+				"C": "Not very; just had a bath.",
+				"D": "Damn strong."
+			}
+		},
+		{
+			"id":"0048",
+			"question":"Do you think there should be rights for orcs?",
+			"answers": {
+				"A": "Yes.",
+				"B": "No.",
+				"C": "Maybe.",
+				"D": "Sure: rights, lefts, right crosses, left jabs, right uppercuts, etc."
+			}
+		},
+		{
+			"id":"0049",
+			"question":"Describe a daring deed.",
+			"answers": {
+				"A": "Inviting a goblin to a Tupperware party.",
+				"B": "Facing a tribal chieftain in single combat.",
+				"C": "Housebreaking a hell hound.",
+				"D": "Leaping off a burning battlement into a crocodile-infested moat in front of an army of orcish archers."
+			}
+		},
+		{
+			"id":"0050",
+			"question":"What is the best thing you can say about skeletons?",
+			"answers": {
+				"A": "They make great tap dancers.",
+				"B": "They don’t have many hit points.",
+				"C": "They don’t eat much.",
+				"D": "Some of my best friends are skeletons – now"
+			}
+		}	
+	]
+}

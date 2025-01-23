@@ -10,7 +10,7 @@
             <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900">
                     <p>Test Results:</p>
-                    @if (isset($surveys))
+                    @if (isset($surveys[0]))
                         @foreach ($surveys as $survey)
                             <p><a href="/showResult/{{ $survey["id"] }}"><span>{{ $survey["survey"]["name"] }}</span></a> <span>{{ $survey['name'] }}</span> <span>{{ $survey['created_at'] }}</span></p>
                         @endforeach                      

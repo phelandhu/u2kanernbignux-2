@@ -14,9 +14,24 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         $user = User::create([
-            'name' => 'Michael Browne',
+            'name' => 'Mike Browne',
             'email' => 'phelandhu@gmail.com',
             'password' => '$2y$12$twFmxhm0/4Ptjy0NmXgoKe1ucg5BXG3fAdBHUS.kCzBthLfnG5PmS'
+        ]);
+        $user = User::create([
+            'name' => 'Michael Browne',
+            'email' => 'mikebrowne2050@gmail.com',
+            'password' => '$2y$12$twFmxhm0/4Ptjy0NmXgoKe1ucg5BXG3fAdBHUS.kCzBthLfnG5PmS'
+        ]);
+        $user = User::create([
+            'name' => 'Cloud Mode',
+            'email' => 'cloudmode1234@gmail.com',
+            'password' => '$2y$12$twFmxhm0/4Ptjy0NmXgoKe1ucg5BXG3fAdBHUS.kCzBthLfnG5PmS'
+        ]);
+        $user = User::create([
+            'name' => 'Show Off',
+            'email' => 'showoff@gmail.com',
+            'password' => '$2y$12$mY8RHdeDsIeuT.4Xo56n5O08SGxVhwiZYthZvlPjWJkRnBw23.UmG'
         ]);
     }
 }
