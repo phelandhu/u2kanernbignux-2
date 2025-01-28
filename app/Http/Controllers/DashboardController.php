@@ -16,10 +16,8 @@ class DashboardController extends Controller
     public function show()
     {
         $user = auth()->user();
-    //    dd($user);
         $user_id = $user->id;
         $surveys = $this->surveyResponseService->getByUserId($user_id);
-//        dd($surveys);
         return view('dashboard', [
             'surveys' => $surveys,
         ]);
