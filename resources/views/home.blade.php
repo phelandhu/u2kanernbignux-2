@@ -86,7 +86,12 @@
                                             <p>At the Golarion Institute for Adventurous Neophyte Training, we'll put you through an intense program of classroom instruction and on-the-job training. Also, at no extra cost, you will receive our Superior Personality Under Development study guide. Just take a few minutes and fill out the following application. You can't afford to pass this opportunity by!</p>
                                             <p>In the future you may want to consider our other courses. Right now we are setting up schedules for our class on Strategic Transfer of Equipment to Alternate Locations</p>
                                             Can you be an adventurer? We here at <span class="">G.I.A.N.T.</span>&trade; can help you with that decision.</p>
-                                            <span class="text-center"><P>Remember our motto: U 2 Kan Ern Big Bux</P></span>
+                                            So if you've talked to us before Login, or if not Register and evaluate yourself
+                                            <span class="text-center">
+                                                <P>Remember our motto: 
+                                                <span class="">U 2 Kan Ern Big Bux</P>
+                                                </span>
+                                            </span>
                                         </div>
                                     </div>
                                 </div>
